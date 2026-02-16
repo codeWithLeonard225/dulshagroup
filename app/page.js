@@ -1,65 +1,49 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <section className="relative h-screen w-full flex flex-col justify-center items-center text-center px-6 bg-[#0B0F19] text-white overflow-hidden">
+
+      {/* Floating Particles */}
+      <div className="particle w-6 h-6 top-[20%] left-[15%]"></div>
+      <div className="particle w-8 h-8 top-[60%] left-[70%]" style={{ animationDelay: "2s" }}></div>
+      <div className="particle w-4 h-4 top-[40%] left-[50%]" style={{ animationDelay: "4s" }}></div>
+      <div className="particle w-10 h-10 top-[75%] left-[30%]" style={{ animationDelay: "1s" }}></div>
+      <div className="particle w-5 h-5 top-[15%] left-[80%]" style={{ animationDelay: "3s" }}></div>
+
+      {/* Soft Background Glow */}
+      <div className="absolute top-0 left-1/2 w-[900px] h-[900px] bg-yellow-500/10 blur-[160px] -translate-x-1/2 -z-10"></div>
+
+      {/* Content */}
+     <div className="mb-4 inline-block px-3 py-1 border border-yellow-500/20 rounded-full bg-yellow-500/5">
+           <span className="text-[10px] tracking-[0.4em] uppercase text-yellow-500 font-bold">
+             Multisector Conglomerate
+           </span>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+
+        <h1 className="text-5xl md:text-7xl lg:text-8xl font-black max-w-6xl mx-auto leading-[0.9] tracking-tighter uppercase italic">
+          Investing in <br />
+          <span className="text-yellow-500">Sierra Leone's</span> Future
+        </h1>
+      <p className="mt-8 text-gray-400 max-w-2xl mx-auto text-lg md:text-xl font-light leading-relaxed">
+          Dulsha Group SL: A leader in Mining, Agriculture, Recycle, 
+          Luxury Real Estate, <span className="text-white">Energy</span>, and the 
+          <span className="text-white"> Dulsha Childhood Foundation</span>.
+        </p>
+
+      <div className="mt-10 flex flex-wrap justify-center gap-6">
+        <a
+          href="/services"
+          className="bg-yellow-500 text-black px-8 py-3 font-semibold rounded-md hover:scale-105 transition-transform"
+        >
+          Explore Services
+        </a>
+
+        <a
+          href="/contact"
+          className="border border-yellow-500 px-8 py-3 font-semibold rounded-md hover:bg-yellow-500 hover:text-black transition"
+        >
+          Partner With Us
+        </a>
+      </div>
+    </section>
   );
 }
